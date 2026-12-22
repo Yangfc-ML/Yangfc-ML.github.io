@@ -9,7 +9,7 @@ redirect_from:
 
 # 🎈 Biography
 
-I am a first-year PhD student at [Nanyang Technological University](https://www.ntu.edu.sg/) under the supervision of [Prof. Bo An](https://personal.ntu.edu.sg/boan/). I received my master degree from the [PALM Lab](https://palm.seu.edu.cn/) at [Southeast University](https://www.seu.edu.cn/) and my bachelor degree from [Anhui University](https://www.ahu.edu.cn/).
+I am a second-year PhD student at [Nanyang Technological University](https://www.ntu.edu.sg/) under the supervision of [Prof. Bo An](https://personal.ntu.edu.sg/boan/). I received my master degree from the [PALM Lab](https://palm.seu.edu.cn/) at [Southeast University](https://www.seu.edu.cn/) and my bachelor degree from [Anhui University](https://www.ahu.edu.cn/).
 
 
 My primary research interests focus on LLM Agent, Reinforcement Learning and Weakly Supervised Learning.
